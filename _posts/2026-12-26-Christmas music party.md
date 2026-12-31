@@ -1,5 +1,5 @@
 ---
-title: WeiMing Lin and Jinlin Chen presented at 2026 BES Annual Meeting (Birmingham)
+title: Chrismas music party!
 author: Jinlin-Chen
 tags:
   - student
