@@ -1,5 +1,5 @@
 ---
-title: Chrismas music party!
+title: Christmas music party！
 author: Jinlin-Chen
 tags:
   - student
